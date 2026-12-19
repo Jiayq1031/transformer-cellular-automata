@@ -1,0 +1,18 @@
+{
+  "samples_per_quadrant": 50,
+  "total": 200,
+  "best_checkpoint_step": 3500,
+  "seen_state_definition": "Actual initial rows used before the selected best checkpoint, selected from recovered training samples. Seen-rule/seen-state pairs are genuine training pairs.",
+  "matched_design": "Same seen/unseen state cases across rule groups; same rule lists across state groups.",
+  "old_eval": "Original partial evaluations preserved separately; matching predictions reused.",
+  "reused_predictions": 50,
+  "unique_unseen_initial_states": 32,
+  "unseen_rules_included": [
+    9,
+    131,
+    132,
+    167,
+    230
+  ],
+  "selection": "Completed predictions only; round-robin over available rules, prefer distinct initial states; no selection by model accuracy."
+}

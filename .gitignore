@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.pyc
+dev-ignore/
+report.md
+eval_bundle/
+
+# Secrets
+.env
+
+# Local setup
+CLAUDE.md
+wandb/
+
+# Cellular automaton generated artifacts
+artifacts/
+data/cache/
+
+# Local archive before the full-row cleanup, test caches and model weights
+/_archive/
+.pytest_cache/
+.pytest_tmp*/
+.cache/
+*.pt
+/job.log
+/quadrants.log
